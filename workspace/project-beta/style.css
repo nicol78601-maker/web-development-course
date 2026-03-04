@@ -1,0 +1,9 @@
+body{
+    background-color: bisque;
+}
+
+.my-image{
+    width: 400px;
+    height: 500px;
+    border-radius: 8px;
+}
